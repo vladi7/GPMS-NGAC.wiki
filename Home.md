@@ -23,19 +23,19 @@ There are multiple ways of starting the project. We recommend installing and sta
 The following 3 parts need to be completed (in order): 
 
 # 1. Project Import from Git
-https://github.com/dianxiangxu/GPMS-NGAC/wiki/1.-Project-Import-from-Git
+https://github.com/vladi7/GPMS-NGAC/wiki/1.-Project-Import-from-Git
 
 # 2. Tomcat Installation
-https://github.com/dianxiangxu/GPMS-NGAC/wiki/2.-Tomcat-Installation
+https://github.com/vladi7/GPMS-NGAC/wiki/2.-Tomcat-Installation
 
 # 3. MongoDB Import Database
-https://github.com/dianxiangxu/GPMS-NGAC/wiki/3.-MongoDB-Import-Database
+https://github.com/vladi7/GPMS-NGAC/wiki/3.-MongoDB-Import-Database
 
 Contact info for fixing problems: 
 vadpb7@umsystem.edu or dubrovenski.v@gmail.com
 
 ## Please try the following tips before contacting the developer: 
 
-https://github.com/dianxiangxu/GPMS-NGAC/wiki/4.-USEFUL-HINTS-FOR-FIXING-THE-PROJECT
+https://github.com/vladi7/GPMS-NGAC/wiki/4.-USEFUL-HINTS-FOR-FIXING-THE-PROJECT
 
 
